@@ -39,7 +39,7 @@ router.post('/', async function (req, res) {
   });
 
   const db = getDb();
-  let docRef = db.collection('pins').doc(user_code);
+  const docRef = db.collection('pins').doc(user_code);
 
   await docRef.set({
     device_code: device_code,
